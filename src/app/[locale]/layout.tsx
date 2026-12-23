@@ -5,7 +5,9 @@ import { getMessages, getTranslations } from 'next-intl/server';
 import type { ReactNode } from 'react';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
+import { EntryMusic } from '@/components/layout/EntryMusic';
 import { WhatsAppButton } from '@/components/layout/WhatsAppButton';
+import { siteConfig } from '@/data/site';
 import { routing } from '@/i18n/routing';
 import { resolveLocale } from '@/i18n/resolve-locale';
 import { absoluteUrl, localizedPath, siteUrl } from '@/lib/seo';
@@ -94,6 +96,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
   const locale = resolveLocale(rawLocale);
   const messages = await getMessages();
   const tCommon = await getTranslations({ locale, namespace: 'common' });
+  const song = siteConfig.entrySong;
+  const songSrc = song.audioFile ?? song.previewUrl;
 
   return (
     <html lang={locale} className={`${bebasNeue.variable} ${manrope.variable}`}>
@@ -108,6 +112,12 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
               {children}
             </main>
             <Footer />
+            <EntryMusic
+              src={songSrc}
+              title={song.title}
+              artist={song.artist}
+              volume={song.volume}
+            />
             <WhatsAppButton />
           </div>
         </NextIntlClientProvider>

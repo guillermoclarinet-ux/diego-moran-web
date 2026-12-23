@@ -99,6 +99,12 @@
     "shortLabel": "WhatsApp",
     "message": "Hello, I would like information about booking Diego Morán, El Salsero Colombiano."
   },
+  "musicPlayer": {
+    "play": "Play music",
+    "pause": "Pause music",
+    "playAria": "Play music: {title} by {artist}",
+    "pauseAria": "Pause music: {title} by {artist}"
+  },
   "home": {
     "hero": {
       "eyebrow": "Colombian salsa · Barranquilla, Colombia",

@@ -27,6 +27,27 @@ export const siteConfig = {
     } satisfies Localized,
   },
   /**
+   * CANCIÓN DE BIENVENIDA
+   * Se intenta reproducir al abrir el sitio (los navegadores bloquean el audio
+   * automático hasta que la persona interactúa; en ese caso aparece el botón
+   * "Activar música" y el primer clic en él inicia la reproducción).
+   * - `audioFile`: si tienes el archivo oficial completo (MP3), guárdalo en
+   *   /public/audio y escribe aquí la ruta, por ejemplo '/audio/la-murga-live.mp3'.
+   *   Tiene prioridad sobre la vista previa.
+   * - `previewUrl`: vista previa de 30 s servida por Spotify para esta pista
+   *   (se usa en bucle mientras no exista el archivo completo).
+   */
+  entrySong: {
+    title: 'La Murga - Live',
+    artist: 'Diego Morán',
+    spotifyTrackId: '3L8ofLk2k4gF5zl28UyuaE',
+    spotifyUrl: 'https://open.spotify.com/track/3L8ofLk2k4gF5zl28UyuaE',
+    audioFile: null as string | null,
+    previewUrl: 'https://p.scdn.co/mp3-preview/16b47bc7db67becbf36fefe31305d19b1d452e2a',
+    /** Volumen inicial (0 a 1). */
+    volume: 0.6,
+  },
+  /**
    * ESPACIOS PARA MATERIAL OFICIAL
    * Cuando tengas las fotos oficiales, guárdalas en /public/images y escribe aquí
    * la ruta correspondiente, por ejemplo: '/images/diego-moran-hero.jpg'.
