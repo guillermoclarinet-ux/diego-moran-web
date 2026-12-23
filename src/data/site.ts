@@ -17,8 +17,8 @@ export const siteConfig = {
   contact: {
     /** Teléfono público del artista (formato visible con indicativo). */
     phone: '+57 300 656 8780',
-    /** Reemplazar por el correo real de contrataciones */
-    email: '[EMAIL]',
+    /** Correo público de contrataciones */
+    email: 'diegomoranorquesta@gmail.com',
     /** WhatsApp en formato internacional, solo dígitos (se usa en wa.me/…). */
     whatsappNumber: '573006568780',
     whatsappMessage: {
