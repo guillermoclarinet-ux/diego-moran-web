@@ -71,7 +71,7 @@ export function Header() {
               Diego Morán
             </span>
             <span className="mt-0.5 block text-[0.56rem] font-bold uppercase tracking-[0.24em] text-gold">
-              El Bravo de la Salsa
+              El Salsero Colombiano
             </span>
           </span>
         </Link>

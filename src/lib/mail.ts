@@ -90,7 +90,7 @@ function buildTeamEmail(data: LeadData) {
   <body style="margin:0;padding:0;background:#f4ece0;font-family:Arial,Helvetica,sans-serif;color:#1c1214;">
     <div style="max-width:640px;margin:0 auto;padding:24px 16px;">
       <div style="background:#120d0e;border-radius:20px 20px 0 0;padding:28px 28px 24px;border-bottom:4px solid #e9b64d;">
-        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Bravo de la Salsa</p>
+        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Salsero Colombiano</p>
         <h1 style="margin:10px 0 0;color:#f8f1e7;font-size:28px;line-height:1.15;">Nueva solicitud de contratación</h1>
       </div>
       <div style="background:#ffffff;padding:26px 28px;border-radius:0 0 20px 20px;">
@@ -130,7 +130,7 @@ function buildCustomerEmail(data: LeadData) {
   <body style="margin:0;padding:0;background:#f4ece0;font-family:Arial,Helvetica,sans-serif;color:#1c1214;">
     <div style="max-width:640px;margin:0 auto;padding:24px 16px;">
       <div style="background:#120d0e;border-radius:20px 20px 0 0;padding:28px 28px 24px;border-bottom:4px solid #e9b64d;">
-        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Bravo de la Salsa Colombiana</p>
+        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Salsero Colombiano</p>
         <h1 style="margin:10px 0 0;color:#f8f1e7;font-size:28px;line-height:1.15;">¡Gracias, ${escapeHtml(firstName)}!</h1>
       </div>
       <div style="background:#ffffff;padding:26px 28px;border-radius:0 0 20px 20px;">
@@ -143,7 +143,7 @@ function buildCustomerEmail(data: LeadData) {
         </div>
         <p style="margin:18px 0 0;font-size:13px;line-height:1.65;color:#6b5e58;">Este mensaje confirma la recepción de tu solicitud, no una reserva confirmada. Si necesitas agregar información, responde a este correo.</p>
       </div>
-      <p style="margin:16px 4px 0;font-size:12px;line-height:1.5;color:#77665f;">Diego Morán · El Bravo de la Salsa Colombiana</p>
+      <p style="margin:16px 4px 0;font-size:12px;line-height:1.5;color:#77665f;">Diego Morán · El Salsero Colombiano</p>
     </div>
   </body>
 </html>`;
@@ -170,7 +170,7 @@ function buildCustomerEmail(data: LeadData) {
   <body style="margin:0;padding:0;background:#f4ece0;font-family:Arial,Helvetica,sans-serif;color:#1c1214;">
     <div style="max-width:640px;margin:0 auto;padding:24px 16px;">
       <div style="background:#120d0e;border-radius:20px 20px 0 0;padding:28px 28px 24px;border-bottom:4px solid #e9b64d;">
-        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Bravo de la Salsa Colombiana</p>
+        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Salsero Colombiano</p>
         <h1 style="margin:10px 0 0;color:#f8f1e7;font-size:28px;line-height:1.15;">Thank you, ${escapeHtml(firstName)}!</h1>
       </div>
       <div style="background:#ffffff;padding:26px 28px;border-radius:0 0 20px 20px;">
@@ -183,7 +183,7 @@ function buildCustomerEmail(data: LeadData) {
         </div>
         <p style="margin:18px 0 0;font-size:13px;line-height:1.65;color:#6b5e58;">This message confirms that we received your request, not a confirmed booking. If you need to add information, simply reply to this email.</p>
       </div>
-      <p style="margin:16px 4px 0;font-size:12px;line-height:1.5;color:#77665f;">Diego Morán · El Bravo de la Salsa Colombiana</p>
+      <p style="margin:16px 4px 0;font-size:12px;line-height:1.5;color:#77665f;">Diego Morán · El Salsero Colombiano</p>
     </div>
   </body>
 </html>`;

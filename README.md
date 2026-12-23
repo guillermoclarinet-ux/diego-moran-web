@@ -1,4 +1,4 @@
-# Diego Morán — El Bravo de la Salsa Colombiana · Sitio oficial
+# Diego Morán — El Salsero Colombiano · Sitio oficial
 
 Sitio web oficial, bilingüe (español / inglés) y listo para producción de **Diego Morán**, cantante de salsa nacido en Barranquilla, Colombia. Incluye biografía, música, videos, galería, tienda de demostración con pagos Wompi, formulario de contrataciones con aviso por correo y todas las bases técnicas de SEO, accesibilidad y rendimiento.
 
@@ -144,7 +144,7 @@ Todo el contenido vive en archivos de datos y en los JSON de mensajes:
 
 | Qué quieres cambiar | Dónde |
 | --- | --- |
-| Teléfono, correo, número de WhatsApp, redes sociales | `src/data/site.ts` → `contact` y `socials`. Reemplaza `[TELÉFONO]`, `[EMAIL]` y `[NÚMERO]` (WhatsApp solo dígitos, ej. `573001234567`). |
+| Teléfono, correo, número de WhatsApp, redes sociales | `src/data/site.ts` → `contact` y `socials`. Teléfono: `+57 300 656 8780`; WhatsApp (solo dígitos): `573006568780`. El correo sigue como `[EMAIL]` hasta tener el dato real. |
 | Fotos oficiales (hero, biografía, contacto, banner) | Guarda las imágenes en `public/images/` y escribe la ruta en `src/data/site.ts` → `media` (ej. `/images/diego-moran-hero.jpg`). Si es `null` o la imagen falla, se muestra el marcador de diseño propio. |
 | Repertorio, línea de tiempo y lanzamientos | `src/data/artist.ts` |
 | Videos de YouTube | `src/data/videos.ts` → `youtubeId` (11 caracteres). Si está vacío se muestra la tarjeta “Muy pronto”. |
@@ -315,7 +315,8 @@ El proyecto **no usa base de datos**. Los pedidos se guardan en un almacén en m
 
 - [ ] Fotos oficiales del artista (hero, biografía, contacto y galería) en `public/images/` y referenciadas en `site.ts`, `gallery.ts` y, si aportan, portadas de lanzamientos y fotos de productos.
 - [ ] IDs de YouTube en `src/data/videos.ts`.
-- [ ] Teléfono real, correo real y número de WhatsApp en `src/data/site.ts` (reemplazar `[TELÉFONO]`, `[EMAIL]`, `[NÚMERO]`).
+- [x] Teléfono real (`+57 300 656 8780`) y número de WhatsApp (`573006568780`) en `src/data/site.ts`.
+- [ ] Correo real en `src/data/site.ts` y en la política de privacidad (reemplazar `[EMAIL]` en `messages/es.json` y `messages/en.json`).
 - [ ] Correo real en la política de privacidad (`messages/*.json` → `privacy.sections`).
 - [ ] Catálogo real y precios definitivos de productos (o decisión de ocultar/retirar la tienda de demostración).
 - [ ] Variables de Resend y verificación del dominio remitente.
@@ -328,5 +329,5 @@ El proyecto **no usa base de datos**. Los pedidos se guardan en un almacén en m
 
 ## 15. Créditos
 
-© 2026 Diego Morán, El Bravo de la Salsa. Todos los derechos reservados.  
+© 2026 Diego Morán, El Salsero Colombiano. Todos los derechos reservados.  
 Página creada por We Are Ibanez SAS.

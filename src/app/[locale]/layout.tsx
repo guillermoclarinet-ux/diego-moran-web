@@ -72,7 +72,7 @@ export async function generateMetadata({ params }: Pick<LayoutProps, 'params'>):
     openGraph: {
       type: 'website',
       url: canonical,
-      siteName: 'Diego Morán — El Bravo de la Salsa Colombiana',
+      siteName: 'Diego Morán — El Salsero Colombiano',
       title: t('title'),
       description: t('description'),
       locale: locale === 'es' ? 'es_CO' : 'en_US',

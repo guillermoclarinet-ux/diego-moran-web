@@ -8,22 +8,22 @@ import type { AppLocale, Localized } from '@/types/content';
 export const siteConfig = {
   name: 'Diego Morán',
   fullName: 'Diego Mauricio Morán González',
-  nickname: 'El Bravo de la Salsa Colombiana',
+  nickname: 'El Salsero Colombiano',
   city: 'Barranquilla',
   country: 'Colombia',
   countryCode: 'CO',
   currency: 'COP',
   locale: 'es-CO',
   contact: {
-    /** Reemplazar por el número real, por ejemplo: +57 300 000 0000 */
-    phone: '[TELÉFONO]',
+    /** Teléfono público del artista (formato visible con indicativo). */
+    phone: '+57 300 656 8780',
     /** Reemplazar por el correo real de contrataciones */
     email: '[EMAIL]',
-    /** Reemplazar por el número real de WhatsApp en formato internacional, solo dígitos: 573000000000 */
-    whatsappNumber: '[NÚMERO]',
+    /** WhatsApp en formato internacional, solo dígitos (se usa en wa.me/…). */
+    whatsappNumber: '573006568780',
     whatsappMessage: {
-      es: 'Hola, quiero información para contratar a Diego Morán, El Bravo de la Salsa Colombiana.',
-      en: 'Hello, I would like information about booking Diego Morán, El Bravo de la Salsa Colombiana.',
+      es: 'Hola, quiero información para contratar a Diego Morán, El Salsero Colombiano.',
+      en: 'Hello, I would like information about booking Diego Morán, The Colombian Salsero.',
     } satisfies Localized,
   },
   /**

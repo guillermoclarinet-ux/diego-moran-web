@@ -2,7 +2,7 @@
   "name": "diego-moran-sitio-oficial",
   "version": "1.0.0",
   "private": true,
-  "description": "Sitio web oficial de Diego Morán, El Bravo de la Salsa Colombiana.",
+  "description": "Sitio web oficial de Diego Morán, El Salsero Colombiano.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

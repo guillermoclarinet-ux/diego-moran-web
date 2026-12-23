@@ -4,8 +4,8 @@ import type { NextRequest } from 'next/server';
 export const runtime = 'nodejs';
 
 const FALLBACK_TITLES: Record<string, string> = {
-  es: 'Diego Morán — El Bravo de la Salsa Colombiana',
-  en: 'Diego Morán — The Bravo of Colombian Salsa',
+  es: 'Diego Morán — El Salsero Colombiano',
+  en: 'Diego Morán — The Colombian Salsero',
 };
 
 /** Imagen Open Graph / Twitter generada dinámicamente con la identidad visual. */
@@ -130,8 +130,8 @@ export async function GET(request: NextRequest) {
                 }}
               >
                 {locale === 'es'
-                  ? 'El Bravo de la Salsa Colombiana'
-                  : 'The Bravo of Colombian Salsa'}
+                  ? 'El Salsero Colombiano'
+                  : 'The Colombian Salsero'}
               </div>
             </div>
           </div>
@@ -165,7 +165,7 @@ export async function GET(request: NextRequest) {
             }}
           >
             <div style={{ display: 'flex' }}>Salsa · Barranquilla, Colombia</div>
-            <div style={{ display: 'flex', color: '#e9b64d' }}>#ElBravoDeLaSalsa</div>
+            <div style={{ display: 'flex', color: '#e9b64d' }}>#ElSalseroColombiano</div>
           </div>
         </div>
       </div>

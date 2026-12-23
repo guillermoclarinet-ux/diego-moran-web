@@ -38,14 +38,14 @@ export const SHIPPING_FEE_COP = 12_000;
  */
 export const products: Product[] = [
   {
-    id: 'camiseta-el-bravo',
-    slug: 'camiseta-el-bravo',
+    id: 'camiseta-el-salsero',
+    slug: 'camiseta-el-salsero',
     category: 'apparel',
     kind: 'tshirt',
     format: 'physical',
     name: {
-      es: 'Camiseta El Bravo — Edición de ejemplo',
-      en: 'El Bravo T-Shirt — Sample Edition',
+      es: 'Camiseta El Salsero — Edición de ejemplo',
+      en: 'The Colombian Salsero T-Shirt — Sample Edition',
     },
     shortDescription: {
       es: 'Camiseta de ejemplo con un diseño gráfico inspirado en el apodo del artista y la energía del Caribe.',

@@ -49,7 +49,7 @@ export async function Footer() {
                   Diego Morán
                 </span>
                 <span className="mt-1 block text-[0.58rem] font-bold uppercase tracking-[0.24em] text-gold">
-                  El Bravo de la Salsa
+                  El Salsero Colombiano
                 </span>
               </span>
             </Link>

@@ -89,11 +89,11 @@ export function ProductArt({ kind, tone, label, tag, className }: ProductArtProp
                   textAnchor="middle"
                   fontFamily="Arial, sans-serif"
                   fontWeight="700"
-                  fontSize="9"
-                  letterSpacing="2.6"
+                  fontSize="8"
+                  letterSpacing="1.7"
                   fill={print}
                 >
-                  EL BRAVO
+                  EL SALSERO
                 </text>
                 <rect x="78" y="152" width="44" height="2.5" rx="1.25" fill={print} opacity="0.85" />
               </g>

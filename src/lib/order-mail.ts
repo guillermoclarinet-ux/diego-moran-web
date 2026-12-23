@@ -236,7 +236,7 @@ function buildCustomerOrderEmail(order: Order) {
   <body style="margin:0;padding:0;background:#f4ece0;font-family:Arial,Helvetica,sans-serif;color:#1c1214;">
     <div style="max-width:640px;margin:0 auto;padding:24px 16px;">
       <div style="background:#120d0e;border-radius:20px 20px 0 0;padding:28px 28px 24px;border-bottom:4px solid #e9b64d;">
-        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Bravo de la Salsa Colombiana</p>
+        <p style="margin:0;color:#e9b64d;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;">Diego Morán · El Salsero Colombiano</p>
         <h1 style="margin:10px 0 0;color:#f8f1e7;font-size:28px;line-height:1.15;">${heading}</h1>
       </div>
       <div style="background:#ffffff;padding:26px 28px;border-radius:0 0 20px 20px;">
@@ -253,7 +253,7 @@ function buildCustomerOrderEmail(order: Order) {
         <p style="margin:16px 0 0;font-size:13px;line-height:1.7;color:#6b5e58;">${escapeHtml(refLabel)}: <strong style="color:#1c1214;">${escapeHtml(order.reference)}</strong><br />${escapeHtml(isEs ? 'Estado' : 'Status')}: <strong style="color:#1c1214;">${escapeHtml(statusText)}</strong></p>
         <p style="margin:16px 0 0;font-size:14px;line-height:1.65;">${escapeHtml(closing)}</p>
       </div>
-      <p style="margin:16px 4px 0;font-size:12px;line-height:1.5;color:#77665f;">Diego Morán · El Bravo de la Salsa Colombiana</p>
+      <p style="margin:16px 4px 0;font-size:12px;line-height:1.5;color:#77665f;">Diego Morán · El Salsero Colombiano</p>
     </div>
   </body>
 </html>`;

@@ -1,12 +1,12 @@
 {
   "meta": {
     "home": {
-      "title": "Diego Morán | The Bravo of Colombian Salsa",
+      "title": "Diego Morán | The Colombian Salsero",
       "description": "Official website of Diego Morán, salsa singer born in Barranquilla, Colombia. Discover his story, music, videos, store and booking information."
     },
     "biography": {
       "title": "Biography and career | Diego Morán",
-      "description": "Discover the career of Diego Morán, El Bravo de la Salsa Colombiana: his beginnings with Los Tímidos, his time with major orchestras and his recent discography."
+      "description": "Discover the career of Diego Morán, El Salsero Colombiano: his beginnings with Los Tímidos, his time with major orchestras and his recent discography."
     },
     "music": {
       "title": "Music and discography | Diego Morán",
@@ -14,7 +14,7 @@
     },
     "videos": {
       "title": "Videos | Diego Morán",
-      "description": "Music videos and live performances by Diego Morán, El Bravo de la Salsa Colombiana."
+      "description": "Music videos and live performances by Diego Morán, El Salsero Colombiano."
     },
     "store": {
       "title": "Store | Diego Morán",
@@ -22,7 +22,7 @@
     },
     "gallery": {
       "title": "Gallery | Diego Morán",
-      "description": "Photo gallery of Diego Morán, El Bravo de la Salsa Colombiana: stage, studio and special moments."
+      "description": "Photo gallery of Diego Morán, El Salsero Colombiano: stage, studio and special moments."
     },
     "booking": {
       "title": "Booking and reservations | Diego Morán",
@@ -89,7 +89,7 @@
     "explore": "Explore",
     "listen": "Listen",
     "contact": "Booking",
-    "rights": "© 2026 Diego Morán, El Bravo de la Salsa. Todos los derechos reservados.",
+    "rights": "© 2026 Diego Morán, El Salsero Colombiano. Todos los derechos reservados.",
     "credit": "Página creada por We Are Ibanez SAS.",
     "privacy": "Privacy policy",
     "contactNote": "For bookings, press and collaborations:"
@@ -97,16 +97,16 @@
   "whatsapp": {
     "label": "Message us on WhatsApp",
     "shortLabel": "WhatsApp",
-    "message": "Hello, I would like information about booking Diego Morán, El Bravo de la Salsa Colombiana."
+    "message": "Hello, I would like information about booking Diego Morán, El Salsero Colombiano."
   },
   "home": {
     "hero": {
       "eyebrow": "Colombian salsa · Barranquilla, Colombia",
       "nameLine1": "Diego",
       "nameLine2": "Morán",
-      "nickname": "El Bravo de la Salsa Colombiana",
+      "nickname": "El Salsero Colombiano",
       "lead": "The force of the Colombian Caribbean turned into salsa. A voice that brings the tradition, flavor and elegance of Barranquilla to every stage.",
-      "photoAlt": "Diego Morán, El Bravo de la Salsa Colombiana",
+      "photoAlt": "Diego Morán, El Salsero Colombiano",
       "photoBadge": "Voice and flavor from Barranquilla",
       "frameNote": "Space reserved for official photography",
       "scroll": "Discover more",
@@ -119,7 +119,7 @@
         "sinceValue": "Since the ’90s"
       }
     },
-    "marquee": "Salsa · Barranquilla · Colombia · El Bravo de la Salsa · Live ·",
+    "marquee": "Salsa · Barranquilla · Colombia · The Colombian Salsero · Live ·",
     "about": {
       "eyebrow": "Who he is",
       "title": "A life devoted to salsa",
@@ -169,14 +169,14 @@
     "hero": {
       "eyebrow": "Biography",
       "title": "Diego Morán",
-      "subtitle": "El Bravo de la Salsa Colombiana",
+      "subtitle": "El Salsero Colombiano",
       "lead": "Salsa singer born in Barranquilla, Colombia. A career built on voice, discipline and love for Caribbean music."
     },
     "intro": {
       "eyebrow": "The artist",
       "title": "From Barranquilla to salsa",
       "paragraphs": [
-        "Diego Mauricio Morán González, known artistically as Diego Morán and recognized as “El Bravo de la Salsa Colombiana”, is a salsa singer born in Barranquilla, Colombia.",
+        "Diego Mauricio Morán González, known artistically as Diego Morán and recognized as “El Salsero Colombiano”, is a salsa singer born in Barranquilla, Colombia.",
         "He began his career in the mid-1990s with the group Los Tímidos. He has since performed with orchestras such as The Latin Brothers, Fruko y sus Tesos, Grupo Galé, Los Titanes and Juventino Ojito y su Son Mocaná, among others.",
         "His repertoire includes songs such as Sobredosis, La Rebelión, La Murga, Pal’ Bailador, Quítate Tú, El Muñeco de la Ciudad and Lloro. His recent discography includes Lloro (2019), Bésame (2020), Menos Mal Tenemos Salsa (2023) and Está Vivo el Amor (2023)."
       ],
@@ -185,7 +185,7 @@
       "facts": [
         { "label": "Name", "value": "Diego Mauricio Morán González" },
         { "label": "Stage name", "value": "Diego Morán" },
-        { "label": "Nickname", "value": "El Bravo de la Salsa Colombiana" },
+        { "label": "Nickname", "value": "El Salsero Colombiano" },
         { "label": "Origin", "value": "Barranquilla, Colombia" },
         { "label": "Genre", "value": "Salsa" }
       ]
@@ -265,7 +265,7 @@
   "store": {
     "hero": {
       "eyebrow": "Store",
-      "title": "Take the flavor of El Bravo with you",
+      "title": "Carry the flavor of the Colombian Salsero with you",
       "lead": "T-shirts, caps and music in a demo store ready to connect with Wompi."
     },
     "demoNotice": {
