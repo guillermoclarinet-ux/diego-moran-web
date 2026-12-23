@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "home": {
+      "title": "Diego Morán | The Bravo of Colombian Salsa",
+      "description": "Official website of Diego Morán, salsa singer born in Barranquilla, Colombia. Discover his story, music, videos, store and booking information."
+    },
+    "biography": {
+      "title": "Biography and career | Diego Morán",
+      "description": "Discover the career of Diego Morán, El Bravo de la Salsa Colombiana: his beginnings with Los Tímidos, his time with major orchestras and his recent discography."
+    },
+    "music": {
+      "title": "Music and discography | Diego Morán",
+      "description": "Listen to Diego Morán on Spotify and explore his recent releases: Lloro, Bésame, Menos Mal Tenemos Salsa and Está Vivo el Amor."
+    },
+    "videos": {
+      "title": "Videos | Diego Morán",
+      "description": "Music videos and live performances by Diego Morán, El Bravo de la Salsa Colombiana."
+    },
+    "store": {
+      "title": "Store | Diego Morán",
+      "description": "Explore the Diego Morán sample store: T-shirts, caps and music. Secure payment with Wompi in Colombian pesos."
+    },
+    "gallery": {
+      "title": "Gallery | Diego Morán",
+      "description": "Photo gallery of Diego Morán, El Bravo de la Salsa Colombiana: stage, studio and special moments."
+    },
+    "booking": {
+      "title": "Booking and reservations | Diego Morán",
+      "description": "Book Diego Morán for your concert, corporate event, wedding or celebration. Fill in the form and receive personalized attention."
+    },
+    "cart": {
+      "title": "Cart | Diego Morán",
+      "description": "Review the sample products in your shopping cart."
+    },
+    "demo": {
+      "title": "Simulated payment | Diego Morán",
+      "description": "Payment simulation for Diego Morán’s sample store."
+    },
+    "confirmation": {
+      "title": "Order confirmation | Diego Morán",
+      "description": "Check the status of your order at Diego Morán’s store."
+    },
+    "checkout": {
+      "title": "Checkout | Diego Morán",
+      "description": "Complete your details and pay securely with Wompi."
+    },
+    "privacy": {
+      "title": "Privacy policy | Diego Morán",
+      "description": "Personal data processing policy of the official Diego Morán website, in accordance with Colombian Law 1581 of 2012."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "biography": "Biography",
+    "music": "Music",
+    "videos": "Videos",
+    "store": "Store",
+    "gallery": "Gallery",
+    "booking": "Booking",
+    "cart": "Cart"
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "mainNav": "Main navigation",
+    "mobileNav": "Mobile navigation menu",
+    "footerNav": "Footer links",
+    "socialNav": "Diego Morán’s official social media",
+    "opensInNewTab": "Opens in a new tab",
+    "listen": "Listen",
+    "hire": "Book now",
+    "viewAll": "View all",
+    "learnMore": "Learn more",
+    "backHome": "Back to home",
+    "language": "Language",
+    "spanish": "Español",
+    "english": "English",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "comingSoon": "Coming soon",
+    "officialMaterial": "Official material coming soon",
+    "photoSpace": "Space reserved for official photography",
+    "demoTag": "Sample product",
+    "demoShort": "Demo store",
+    "viewProduct": "View product",
+    "loading": "Loading…"
+  },
+  "footer": {
+    "tagline": "Colombian salsa with roots, elegance and flavor. From Barranquilla to the world.",
+    "explore": "Explore",
+    "listen": "Listen",
+    "contact": "Booking",
+    "rights": "© 2026 Diego Morán, El Bravo de la Salsa. Todos los derechos reservados.",
+    "credit": "Página creada por We Are Ibanez SAS.",
+    "privacy": "Privacy policy",
+    "contactNote": "For bookings, press and collaborations:"
+  },
+  "whatsapp": {
+    "label": "Message us on WhatsApp",
+    "shortLabel": "WhatsApp",
+    "message": "Hello, I would like information about booking Diego Morán, El Bravo de la Salsa Colombiana."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Colombian salsa · Barranquilla, Colombia",
+      "nameLine1": "Diego",
+      "nameLine2": "Morán",
+      "nickname": "El Bravo de la Salsa Colombiana",
+      "lead": "The force of the Colombian Caribbean turned into salsa. A voice that brings the tradition, flavor and elegance of Barranquilla to every stage.",
+      "photoAlt": "Diego Morán, El Bravo de la Salsa Colombiana",
+      "photoBadge": "Voice and flavor from Barranquilla",
+      "frameNote": "Space reserved for official photography",
+      "scroll": "Discover more",
+      "stats": {
+        "originLabel": "Origin",
+        "originValue": "Barranquilla, Colombia",
+        "genreLabel": "Genre",
+        "genreValue": "Salsa",
+        "sinceLabel": "In music",
+        "sinceValue": "Since the ’90s"
+      }
+    },
+    "marquee": "Salsa · Barranquilla · Colombia · El Bravo de la Salsa · Live ·",
+    "about": {
+      "eyebrow": "Who he is",
+      "title": "A life devoted to salsa",
+      "lead": "Diego Mauricio Morán González, known artistically as Diego Morán, is a salsa singer born in Barranquilla, Colombia.",
+      "body": "He began his career in the mid-1990s with Los Tímidos and has since shared stages and studios with orchestras such as The Latin Brothers, Fruko y sus Tesos, Grupo Galé, Los Titanes and Juventino Ojito y su Son Mocaná, among others.",
+      "highlights": "1990s beginnings · Major orchestras · Recent discography",
+      "cta": "Explore his career",
+      "photoLabel": "Diego Morán on stage",
+      "sealTop": "Salsa",
+      "sealBottom": "with roots"
+    },
+    "repertoire": {
+      "eyebrow": "In his voice",
+      "title": "A repertoire that gets everyone dancing",
+      "description": "Salsa classics that are part of his repertoire.",
+      "seeMusic": "Listen to his music"
+    },
+    "releases": {
+      "eyebrow": "Recent discography",
+      "title": "New chapters of his salsa",
+      "description": "Four releases that showcase his artistic vitality.",
+      "coverNote": "Official cover coming soon",
+      "viewMusic": "Explore all his music"
+    },
+    "videos": {
+      "eyebrow": "On video",
+      "title": "Salsa to watch and feel",
+      "description": "A selection of videos and performances by the artist.",
+      "cta": "Watch all videos"
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "Moments that sound like salsa",
+      "description": "A look at Diego Morán’s energy on stage.",
+      "cta": "View gallery"
+    },
+    "booking": {
+      "eyebrow": "Booking",
+      "title": "Bring Diego Morán’s salsa to your event",
+      "description": "Concerts, corporate events, private parties and celebrations. Tell us what you have in mind and receive a tailored proposal.",
+      "cta": "Request a quote",
+      "call": "Call now",
+      "whatsapp": "Message on WhatsApp"
+    }
+  },
+  "biography": {
+    "hero": {
+      "eyebrow": "Biography",
+      "title": "Diego Morán",
+      "subtitle": "El Bravo de la Salsa Colombiana",
+      "lead": "Salsa singer born in Barranquilla, Colombia. A career built on voice, discipline and love for Caribbean music."
+    },
+    "intro": {
+      "eyebrow": "The artist",
+      "title": "From Barranquilla to salsa",
+      "paragraphs": [
+        "Diego Mauricio Morán González, known artistically as Diego Morán and recognized as “El Bravo de la Salsa Colombiana”, is a salsa singer born in Barranquilla, Colombia.",
+        "He began his career in the mid-1990s with the group Los Tímidos. He has since performed with orchestras such as The Latin Brothers, Fruko y sus Tesos, Grupo Galé, Los Titanes and Juventino Ojito y su Son Mocaná, among others.",
+        "His repertoire includes songs such as Sobredosis, La Rebelión, La Murga, Pal’ Bailador, Quítate Tú, El Muñeco de la Ciudad and Lloro. His recent discography includes Lloro (2019), Bésame (2020), Menos Mal Tenemos Salsa (2023) and Está Vivo el Amor (2023)."
+      ],
+      "photoAlt": "Diego Morán, Colombian salsa singer",
+      "factsTitle": "At a glance",
+      "facts": [
+        { "label": "Name", "value": "Diego Mauricio Morán González" },
+        { "label": "Stage name", "value": "Diego Morán" },
+        { "label": "Nickname", "value": "El Bravo de la Salsa Colombiana" },
+        { "label": "Origin", "value": "Barranquilla, Colombia" },
+        { "label": "Genre", "value": "Salsa" }
+      ]
+    },
+    "timeline": {
+      "eyebrow": "Career",
+      "title": "A timeline with flavor",
+      "description": "The artistic and recording milestones that have shaped his path."
+    },
+    "repertoire": {
+      "eyebrow": "Repertoire",
+      "title": "Songs that define him",
+      "description": "A selection of songs from his repertoire."
+    },
+    "cta": {
+      "title": "Would you like Diego Morán to perform at your event?",
+      "description": "Tell us the date, city and type of event.",
+      "button": "Let’s talk about your event"
+    }
+  },
+  "music": {
+    "hero": {
+      "eyebrow": "Music",
+      "title": "Salsa you can feel",
+      "lead": "Listen to Diego Morán on Spotify and explore his latest releases."
+    },
+    "spotify": {
+      "eyebrow": "Player",
+      "title": "Listen on Spotify",
+      "description": "Press play and enjoy his songs without leaving this page.",
+      "iframeTitle": "Diego Morán’s Spotify player",
+      "follow": "Follow on Spotify",
+      "open": "Open in Spotify"
+    },
+    "platforms": {
+      "eyebrow": "Also available on",
+      "title": "Choose your platform",
+      "description": "Find his music on your favorite streaming service.",
+      "open": "Open"
+    },
+    "discography": {
+      "eyebrow": "Recent discography",
+      "title": "Releases",
+      "description": "Lloro (2019), Bésame (2020), Menos Mal Tenemos Salsa (2023) and Está Vivo el Amor (2023).",
+      "coverNote": "Official cover coming soon",
+      "listen": "Listen on Spotify"
+    },
+    "repertoire": {
+      "eyebrow": "Repertoire",
+      "title": "Songs to dance all night long",
+      "description": "A selection of songs that are part of his repertoire."
+    }
+  },
+  "videos": {
+    "hero": {
+      "eyebrow": "Videos",
+      "title": "Salsa in motion",
+      "lead": "Music videos and live performances. The player only loads when you decide to play."
+    },
+    "play": "Play video",
+    "playNamed": "Play {title}",
+    "iframeTitle": "YouTube video: {title}",
+    "comingSoon": "Coming soon",
+    "comingSoonDescription": "We are preparing this official material.",
+    "privacyNote": "When you play a video, the YouTube player will load.",
+    "channelCta": "Visit the official YouTube channel"
+  },
+  "gallery": {
+    "hero": {
+      "eyebrow": "Gallery",
+      "title": "Diego Morán’s energy in pictures",
+      "lead": "Stage, studio and moments behind the show. A visual space for the artist’s official material."
+    },
+    "pending": "Coming soon",
+    "note": "Official photographs will be added soon."
+  },
+  "store": {
+    "hero": {
+      "eyebrow": "Store",
+      "title": "Take the flavor of El Bravo with you",
+      "lead": "T-shirts, caps and music in a demo store ready to connect with Wompi."
+    },
+    "demoNotice": {
+      "title": "Sample products",
+      "text": "The items in this store are examples created to demonstrate how the catalog and payment flow work. They are not official products for sale."
+    },
+    "categories": {
+      "all": "All",
+      "apparel": "T-shirts",
+      "headwear": "Caps",
+      "music": "Music"
+    },
+    "addToCart": "Add to cart",
+    "added": "Added",
+    "viewProduct": "View product",
+    "taxNote": "Prices in Colombian pesos (COP).",
+    "shippingNote": "Shipping calculated in the cart.",
+    "featured": "Sample selection",
+    "catalogTitle": "Catalog",
+    "catalogDescription": "Six demo items: T-shirts, caps and music.",
+    "categoryLabel": "Category"
+  },
+  "product": {
+    "back": "Back to the store",
+    "quantity": "Quantity",
+    "subtotalLabel": "Subtotal",
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "addToCart": "Add to cart",
+    "buyNow": "Buy now",
+    "added": "Product added to cart",
+    "details": "Product details",
+    "demoLabel": "Sample product",
+    "demoText": "This item is a demo example. Its purchase does not represent the sale of an official product.",
+    "shippingTitle": "Shipping and delivery",
+    "shippingPhysical": "Physical product. Shipping is calculated in the cart and delivery is arranged after payment is confirmed.",
+    "shippingDigital": "Sample digital product. In a live store, a download link would be sent after payment is confirmed.",
+    "securePayment": "Secure payment with Wompi",
+    "related": "You may also like",
+    "category": {
+      "apparel": "T-shirt",
+      "headwear": "Cap",
+      "music": "Music"
+    }
+  },
+  "cart": {
+    "eyebrow": "Store",
+    "title": "Your cart",
+    "emptyTitle": "Your cart is empty",
+    "emptyText": "Explore the sample products and add your favorites.",
+    "emptyCta": "Go to the store",
+    "product": "Product",
+    "quantity": "Quantity",
+    "price": "Price",
+    "remove": "Remove",
+    "removeAria": "Remove {name} from cart",
+    "decrease": "Decrease quantity of {name}",
+    "increase": "Increase quantity of {name}",
+    "quantityAria": "Quantity of {name}",
+    "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shippingFree": "Free",
+    "total": "Total",
+    "checkout": "Proceed to checkout",
+    "continue": "Continue shopping",
+    "secure": "Secure payment with Wompi",
+    "demoNote": "Prices correspond to sample products.",
+    "freeShippingNote": "Free shipping on orders over {amount}.",
+    "maxQtyNote": "Maximum {max} units per product."
+  },
+  "checkout": {
+    "eyebrow": "Store",
+    "title": "Checkout",
+    "lead": "Complete your details to continue with secure payment.",
+    "contactTitle": "Contact information",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "shippingTitle": "Shipping address",
+    "city": "City",
+    "country": "Country",
+    "address": "Address",
+    "addressPlaceholder": "Street, number, neighborhood, references",
+    "orderTitle": "Your order",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "editCart": "Edit cart",
+    "consent": "I accept the privacy policy and the processing of my data to manage this order.",
+    "privacyLink": "privacy policy",
+    "submit": "Continue to payment",
+    "processing": "Preparing payment…",
+    "redirectNote": "You will be redirected to Wompi to complete your payment securely.",
+    "secure": "Secure payment with Wompi",
+    "wompiTest": "Wompi · test mode",
+    "demoModeTitle": "Demo mode",
+    "demoModeText": "Wompi is not configured in this environment. If you continue, you will go to a simulated payment screen to test the full flow.",
+    "emptyCart": "Your cart is empty.",
+    "emptyCta": "Go to the store",
+    "validation": {
+      "name": "Enter your full name.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "city": "Enter the shipping city.",
+      "country": "Enter the shipping country.",
+      "address": "Enter the shipping address.",
+      "consent": "You must accept the privacy policy to continue."
+    },
+    "errors": {
+      "invalid_input": "Check the form fields and try again.",
+      "empty_cart": "Your cart is empty.",
+      "product_unavailable": "One of the products is no longer available. Please review your cart.",
+      "invalid_quantity": "The quantity of one of the products is not valid.",
+      "rate_limited": "Too many attempts. Please wait a moment before continuing.",
+      "configuration_error": "The payment system is not properly configured. Contact us to complete your purchase.",
+      "server_error": "We could not prepare the payment. Please try again in a few moments."
+    }
+  },
+  "demo": {
+    "eyebrow": "Simulated payment",
+    "title": "Wompi demo mode",
+    "text": "Wompi is not configured in this environment, so this step simulates the payment result. No real charge will be made.",
+    "orderSummary": "Order summary",
+    "approve": "Simulate approved payment",
+    "decline": "Simulate declined payment",
+    "back": "Back to cart",
+    "noOrder": "We could not find this order. Please return to the store and try again."
+  },
+  "confirmation": {
+    "eyebrow": "Order confirmation",
+    "approved": {
+      "title": "Payment approved!",
+      "text": "Thank you for your purchase. We have received your payment and will send your confirmation by email."
+    },
+    "pending": {
+      "title": "We are verifying your payment",
+      "text": "Your order has been registered and we are waiting for Wompi’s confirmation. If payment has already been made, the confirmation will arrive by email."
+    },
+    "declined": {
+      "title": "Payment was not approved",
+      "text": "We could not process the payment. You can try again from your cart."
+    },
+    "pendingReview": {
+      "title": "Payment under review",
+      "text": "We could not check the status right now. If you have already paid, you will receive confirmation by email once Wompi notifies us."
+    },
+    "demoApproved": {
+      "title": "Simulated payment approved",
+      "text": "This is a demo purchase: no real charge was made."
+    },
+    "demoDeclined": {
+      "title": "Simulated payment declined",
+      "text": "This is a simulation: no real charge was made."
+    },
+    "orderSummary": "Order summary",
+    "reference": "Reference",
+    "status": "Status",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shippingFree": "Free",
+    "total": "Total",
+    "transactionId": "Transaction ID",
+    "statusLabels": {
+      "APPROVED": "Approved",
+      "DECLINED": "Declined",
+      "PENDING": "Pending",
+      "VOIDED": "Voided",
+      "ERROR": "Error",
+      "DEMO_APPROVED": "Approved (demo)",
+      "DEMO_DECLINED": "Declined (demo)",
+      "UNKNOWN": "To be verified"
+    },
+    "backStore": "Back to the store",
+    "goHome": "Go to home",
+    "retry": "Try again",
+    "missingOrder": "We could not find the details of this order on this device. If you have already paid, check your confirmation email or contact us with your reference."
+  },
+  "booking": {
+    "hero": {
+      "eyebrow": "Booking and reservations",
+      "title": "Your event, with Diego Morán’s salsa",
+      "lead": "Concerts, corporate events, weddings and celebrations. Fill in the form and the booking team will contact you."
+    },
+    "contact": {
+      "title": "Booking contact",
+      "phone": "Phone",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "whatsappCta": "Message on WhatsApp",
+      "note": "You can also reach us directly by phone or email.",
+      "photoAlt": "Diego Morán on stage"
+    },
+    "form": {
+      "title": "Tell us about your event",
+      "subtitle": "Fields marked with * are required.",
+      "name": "Full name *",
+      "company": "Company or organization",
+      "phone": "Phone *",
+      "email": "Email address *",
+      "eventType": "Event type *",
+      "eventDate": "Event date *",
+      "city": "City *",
+      "country": "Country *",
+      "budget": "Budget (optional)",
+      "message": "Message *",
+      "privacy": "I authorize the processing of my personal data in accordance with Colombian Law 1581 of 2012 and the privacy policy. *",
+      "privacyLink": "View privacy policy",
+      "messagePlaceholder": "Tell us about the event, the venue, the duration and what you need.",
+      "submit": "Send request",
+      "sending": "Sending…",
+      "successTitle": "Request sent!",
+      "successText": "Thank you for reaching out. We have received your request and will contact you by email or phone.",
+      "sendAnother": "Send another request",
+      "errorTitle": "We could not send your request",
+      "errorText": "Check the marked fields or try again. If the problem persists, message us on WhatsApp.",
+      "selectPlaceholder": "Select an option",
+      "eventTypes": {
+        "wedding": "Wedding",
+        "corporate": "Corporate event",
+        "concert": "Concert or festival",
+        "birthday": "Birthday or anniversary",
+        "private": "Private event",
+        "other": "Other"
+      },
+      "budgets": {
+        "undecided": "To be defined",
+        "under10": "Under COP $10 million",
+        "10to25": "Between COP $10 and $25 million",
+        "25to50": "Between COP $25 and $50 million",
+        "over50": "Over COP $50 million",
+        "other": "Other / prefer to discuss"
+      }
+    },
+    "errors": {
+      "name": "Enter your full name.",
+      "company": "The company name is too long.",
+      "phone": "Enter a valid phone number.",
+      "email": "Enter a valid email address.",
+      "eventType": "Select the event type.",
+      "eventDate": "Choose a valid date from today onward.",
+      "city": "Enter the city.",
+      "country": "Enter the country.",
+      "budget": "Select a valid option.",
+      "message": "Write a message of at least 10 characters.",
+      "privacy": "You must accept the data processing terms to continue.",
+      "token": "Your form session expired. We will try to send it again.",
+      "rate_limited": "You have sent several requests in a short time. Please wait a few minutes before trying again.",
+      "email_unavailable": "The email service is unavailable right now. Please message us on WhatsApp.",
+      "server_error": "An error occurred while sending the form. Please try again.",
+      "generic": "Check the marked fields."
+    }
+  },
+  "privacy": {
+    "hero": {
+      "eyebrow": "Legal",
+      "title": "Privacy policy",
+      "lead": "How we process and protect your personal data, in compliance with Colombian Law 1581 of 2012."
+    },
+    "updated": "Last updated: 2026",
+    "sections": [
+      {
+        "title": "1. Data controller",
+        "body": "Personal data collected through this website is processed by Diego Morán’s booking team. For questions, requests or complaints regarding personal data, you can write to [EMAIL]."
+      },
+      {
+        "title": "2. Data we collect",
+        "body": "Through the booking form we collect the data you choose to provide: name, company, phone, email, event type, date, city, country, budget and message. In the store we collect the data needed to process an order: name, email, phone and shipping address where applicable."
+      },
+      {
+        "title": "3. Purposes",
+        "body": "We use your data to respond to booking requests, prepare quotes, coordinate events, manage orders and payments, send email confirmations, handle inquiries and comply with legal obligations. We do not use your data for other purposes without your authorization."
+      },
+      {
+        "title": "4. Authorization and rights",
+        "body": "By submitting a form you give your prior, express and informed authorization for the processing of your data. As the data subject you may know, update, rectify and delete your information, as well as revoke your authorization and file complaints with the Superintendencia de Industria y Comercio. To exercise these rights, write to [EMAIL] stating your request."
+      },
+      {
+        "title": "5. Processors and third parties",
+        "body": "To operate the website and provide our services we may rely on infrastructure, email, payment and embedded content providers, including Vercel, Resend, Wompi, Spotify and YouTube. These providers may process technical or payment data under their own policies. Card payments are processed directly on Wompi’s platform; this website does not store card data."
+      },
+      {
+        "title": "6. Retention and security",
+        "body": "We retain data for as long as necessary to handle your request, manage your order or comply with legal obligations. We apply reasonable technical and organizational measures to protect information against unauthorized access, loss or alteration."
+      },
+      {
+        "title": "7. Local storage and cookies",
+        "body": "We use browser local storage to remember your language and the products in your cart. Your cart is stored only on your device. Spotify and YouTube players only load when you decide to play content."
+      },
+      {
+        "title": "8. Changes to this policy",
+        "body": "We may update this policy to reflect legal or operational changes. The current version will always be published on this page."
+      }
+    ]
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page is out of tune",
+    "description": "The address you are looking for does not exist or has changed. Head back home to keep enjoying salsa.",
+    "cta": "Back to home"
+  }
+}
