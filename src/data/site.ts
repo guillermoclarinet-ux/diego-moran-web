@@ -27,10 +27,14 @@ export const siteConfig = {
     } satisfies Localized,
   },
   /**
-   * CANCIÓN DE BIENVENIDA
-   * Se intenta reproducir al abrir el sitio (los navegadores bloquean el audio
-   * automático hasta que la persona interactúa; en ese caso aparece el botón
-   * "Activar música" y el primer clic en él inicia la reproducción).
+   * CANCIÓN DEL VINILO DEL HERO
+   * Se reproduce en el marco de la foto principal del inicio (HeroVinylPlayer).
+   * - Al abrir el inicio se intenta reproducir automáticamente y el vinilo del
+   *   marcador "Espacio reservado para fotografía oficial" gira mientras suena.
+   * - Los navegadores bloquean el audio automático con sonido hasta que la persona
+   *   interactúa. Si lo bloquean, aparece el botón dorado "Activar música" arriba
+   *   a la derecha del marco y el propio vinilo también se puede pulsar.
+   * - Al pausar, el vinilo se detiene.
    * - `audioFile`: si tienes el archivo oficial completo (MP3), guárdalo en
    *   /public/audio y escribe aquí la ruta, por ejemplo '/audio/la-murga-live.mp3'.
    *   Tiene prioridad sobre la vista previa.

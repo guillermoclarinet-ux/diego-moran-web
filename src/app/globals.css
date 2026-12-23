@@ -398,6 +398,49 @@
   animation-delay: 0.25s;
 }
 
+/* Vinilo del hero: gira mientras suena la música y se detiene al pausar */
+.vinyl-disc {
+  animation: spin-slow 8s linear infinite;
+  animation-play-state: paused;
+  will-change: transform;
+}
+
+.vinyl-disc.is-spinning {
+  animation-play-state: running;
+}
+
+.vinyl-sheen {
+  background: conic-gradient(
+    from 18deg at 50% 50%,
+    transparent 0deg 24deg,
+    rgba(255, 255, 255, 0.2) 36deg,
+    transparent 52deg 128deg,
+    rgba(233, 182, 77, 0.18) 150deg,
+    transparent 172deg 232deg,
+    rgba(255, 255, 255, 0.16) 254deg,
+    transparent 272deg 360deg
+  );
+  mix-blend-mode: screen;
+}
+
+@keyframes music-invite {
+  0% {
+    box-shadow:
+      0 0 0 0 rgba(233, 182, 77, 0.6),
+      0 18px 40px -14px rgba(0, 0, 0, 0.9);
+  }
+  70%,
+  100% {
+    box-shadow:
+      0 0 0 16px rgba(233, 182, 77, 0),
+      0 18px 40px -14px rgba(0, 0, 0, 0.9);
+  }
+}
+
+.music-invite {
+  animation: music-invite 2.2s ease-out infinite;
+}
+
 .marquee-track {
   display: flex;
   width: max-content;
@@ -438,5 +481,12 @@
 
   .marquee-track {
     animation: none;
+  }
+
+  /* El giro del vinilo del hero se conserva aunque el sistema reduzca movimiento:
+     es parte esencial de la experiencia solicitada. */
+  .vinyl-disc {
+    animation-duration: 8s !important;
+    animation-iteration-count: infinite !important;
   }
 }

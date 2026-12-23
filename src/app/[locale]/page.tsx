@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { FaSpotify, FaWhatsapp } from 'react-icons/fa6';
 import { LuArrowRight, LuCalendarDays, LuHeadphones, LuPlay } from 'react-icons/lu';
 import { GalleryGrid } from '@/components/gallery/GalleryGrid';
+import { HeroVinylPlayer } from '@/components/music/HeroVinylPlayer';
 import { ReleaseCover } from '@/components/music/ReleaseCover';
 import { RepertoireList } from '@/components/music/RepertoireList';
 import { ArtistJsonLd } from '@/components/seo/ArtistJsonLd';
@@ -146,41 +147,16 @@ export default async function HomePage({ params }: HomePageProps) {
             </dl>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[32rem] animate-fade-in delay-200 lg:max-w-none">
-            <div
-              aria-hidden="true"
-              className="absolute -inset-3 rounded-[2.4rem] border border-gold/25 sm:-inset-4"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute -right-4 -bottom-5 hidden h-32 w-32 rounded-full border border-red/45 sm:block"
-            />
-
-            <OfficialPhoto
-              src={siteConfig.media.heroPhoto}
-              alt={t('hero.photoAlt')}
-              className="aspect-[4/5] w-full rounded-[2rem] shadow-[0_50px_100px_-35px_rgba(0,0,0,0.95)] ring-1 ring-white/15"
-              sizes="(min-width: 1024px) 44vw, 92vw"
-              preload
-            >
-              <PhotoPlaceholder
-                tone="red"
-                variant="hero"
-                label={t('hero.frameNote')}
-                ariaLabel={t('hero.photoAlt')}
-                className="h-full w-full rounded-[2rem]"
-              />
-            </OfficialPhoto>
-
-            <div className="absolute -top-4 left-5 z-10 inline-flex items-center gap-2.5 rounded-full border border-gold/40 bg-coal/95 px-4 py-2.5 text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-gold shadow-2xl backdrop-blur sm:left-7">
-              <span className="flex items-end gap-0.5" aria-hidden="true">
-                <span className="eq-bar h-3 w-[2px]" />
-                <span className="eq-bar h-4 w-[2px]" />
-                <span className="eq-bar h-2.5 w-[2px]" />
-              </span>
-              {t('hero.photoBadge')}
-            </div>
-          </div>
+          <HeroVinylPlayer
+            photoSrc={siteConfig.media.heroPhoto}
+            photoAlt={t('hero.photoAlt')}
+            frameLabel={t('hero.frameNote')}
+            badge={t('hero.photoBadge')}
+            songTitle={siteConfig.entrySong.title}
+            songArtist={siteConfig.entrySong.artist}
+            songSrc={siteConfig.entrySong.audioFile ?? siteConfig.entrySong.previewUrl}
+            songVolume={siteConfig.entrySong.volume}
+          />
         </div>
       </section>
 

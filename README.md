@@ -147,7 +147,7 @@ Todo el contenido vive en archivos de datos y en los JSON de mensajes:
 | Teléfono, correo, número de WhatsApp, redes sociales | `src/data/site.ts` → `contact` y `socials`. Teléfono: `+57 300 656 8780`; WhatsApp (solo dígitos): `573006568780`; correo: `diegomoranorquesta@gmail.com`. |
 | Fotos oficiales (hero, biografía, contacto, banner) | Guarda las imágenes en `public/images/` y escribe la ruta en `src/data/site.ts` → `media` (ej. `/images/diego-moran-hero.jpg`). Si es `null` o la imagen falla, se muestra el marcador de diseño propio. |
 | Repertorio, línea de tiempo y lanzamientos | `src/data/artist.ts` |
-| Canción de bienvenida (título, artista, audio y volumen) | `src/data/site.ts` → `entrySong`. Por defecto suena la vista previa de 30 s de Spotify de «La Murga - Live» en bucle; para la canción completa, guarda el MP3 en `public/audio/` y escribe la ruta en `entrySong.audioFile` (ej. `/audio/la-murga-live.mp3`). |
+| Canción del vinilo del hero (título, artista, audio y volumen) | `src/data/site.ts` → `entrySong`. Suena en el marco de la foto principal del inicio (`src/components/music/HeroVinylPlayer.tsx`): por defecto, la vista previa de 30 s de Spotify de «La Murga - Live» en bucle; para la canción completa, guarda el MP3 en `public/audio/` y escribe la ruta en `entrySong.audioFile` (ej. `/audio/la-murga-live.mp3`). |
 | Videos de YouTube | `src/data/videos.ts` → `youtubeId` (11 caracteres). Si está vacío se muestra la tarjeta “Muy pronto”. |
 | Galería | `src/data/gallery.ts` → `image` (ruta en `public/images/`). |
 | Productos, precios y descripciones | `src/data/products.ts` (precios en pesos colombianos, sin centavos). |
@@ -160,12 +160,13 @@ Todo el contenido vive en archivos de datos y en los JSON de mensajes:
 2. Copia allí las fotos oficiales (JPG/WebP optimizados; se recomienda 1600 px de ancho para hero y 1200×1500 px para retratos).
 3. Actualiza las rutas en `src/data/site.ts` (fotos del artista), `src/data/gallery.ts` (galería) y, si aplica, `coverImage` en `src/data/artist.ts` y `image` en `src/data/products.ts`.
 
-### Canción de bienvenida
+### Canción y vinilo del hero
 
-- El reproductor (`src/components/layout/EntryMusic.tsx`, montado en el layout de idioma) intenta reproducir «La Murga - Live» de Diego Morán al abrir el sitio, en bucle y con volumen inicial `0.6` (`entrySong.volume`).
-- Los navegadores bloquean el audio automático con sonido hasta que la persona interactúa con la página. Si ocurre, aparece el botón flotante **Activar música** abajo a la izquierda; el primer clic inicia la canción. Una vez activa sigue sonando al navegar entre páginas.
-- Si la persona pausa la música, no se vuelve a reproducir automáticamente durante esa sesión (`sessionStorage`, clave `dm-music-off`).
+- `HeroVinylPlayer` (`src/components/music/HeroVinylPlayer.tsx`) se renderiza en el hero del inicio. Al abrir el inicio intenta reproducir «La Murga - Live» de Diego Morán, en bucle y con volumen inicial `0.6` (`entrySong.volume`). Mientras suena, el disco de vinilo del marcador **Espacio reservado para fotografía oficial** gira y se detiene al pausar; el giro se conserva incluso si el sistema tiene activado `prefers-reduced-motion` (es parte esencial de la experiencia solicitada).
+- Los navegadores bloquean el audio automático con sonido hasta que la persona interactúa con la página. Si lo bloquean, el vinilo queda quieto y aparece el botón dorado **Activar música** arriba a la derecha del marco; pulsar ese botón o el propio vinilo inicia la canción y el giro. Al reproducir, el botón cambia a **Pausar música**.
+- Si la persona pausa, la música no se vuelve a reproducir automáticamente durante esa sesión (`sessionStorage`, clave `dm-music-off`). El reproductor vive solo en el hero: al salir del inicio la música se detiene y al volver se intenta reproducir de nuevo.
 - Por defecto se usa la vista previa de 30 s de Spotify (`previewUrl`, permitida en la CSP vía `media-src https://*.scdn.co`). Para sonar la canción completa con archivo propio, copia el MP3 a `public/audio/` y define `entrySong.audioFile`; si `audioFile` está presente, tiene prioridad sobre la vista previa.
+- Si más adelante agregas la foto oficial del hero, el marcador con el vinilo se reemplaza por la foto y la música sigue disponible mediante el botón superior del marco.
 
 ### Videos de YouTube
 
@@ -291,8 +292,8 @@ El proyecto **no usa base de datos**. Los pedidos se guardan en un almacén en m
 - **Sitemap y robots:** `src/app/sitemap.ts` (páginas estáticas + fichas de producto, con alternates por idioma) y `src/app/robots.ts` (excluye APIs y pantallas de flujo).
 - **Datos estructurados:** JSON-LD `MusicGroup` en el inicio (`src/components/seo/ArtistJsonLd.tsx`) con álbumes y perfiles oficiales (`sameAs`), y JSON-LD `Product` en cada ficha de la tienda (`src/components/seo/ProductJsonLd.tsx`).
 - **Rendimiento:** páginas estáticas siempre que es posible, fuentes con `next/font`, imágenes con `next/image`, videos con fachada de carga diferida (YouTube solo se carga al pulsar reproducir), Spotify embebido con `loading="lazy"`.
-- **Canción de bienvenida:** `<audio>` nativo en el layout (vista previa de Spotify en bucle o archivo propio en `public/audio/`), con intento de reproducción automática y botón accesible “Activar música” si el navegador lo bloquea.
-- **Accesibilidad:** HTML semántico, enlace “Saltar al contenido”, foco visible, etiquetas y `aria-*` en formularios y controles, menú móvil con cierre por Escape y bloqueo de scroll, contraste alto (texto claro sobre fondos oscuros), respeto a `prefers-reduced-motion`, textos alternativos.
+- **Música del hero:** `<audio>` nativo en `HeroVinylPlayer` (vista previa de Spotify en bucle o archivo propio en `public/audio/`), con intento de reproducción automática. El vinilo del marcador gira mientras suena y se detiene al pausar; si el navegador bloquea el autoplay aparecen el botón accesible “Activar música” y el propio vinilo clicable.
+- **Accesibilidad:** HTML semántico, enlace “Saltar al contenido”, foco visible, etiquetas y `aria-*` en formularios y controles, menú móvil con cierre por Escape y bloqueo de scroll, contraste alto (texto claro sobre fondos oscuros), respeto a `prefers-reduced-motion` (salvo el giro del vinilo del hero, esencial para la experiencia solicitada), textos alternativos.
 - **Seguridad:** cabeceras `Content-Security-Policy`, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy` y `Cross-Origin-Opener-Policy` en `next.config.ts`; `poweredByHeader: false`.
 
 ---
@@ -317,7 +318,7 @@ El proyecto **no usa base de datos**. Los pedidos se guardan en un almacén en m
 | Sitemap o canonical con `localhost` | `NEXT_PUBLIC_APP_URL` no estaba definida al compilar | Define la variable y vuelve a desplegar. |
 | “Cookie del pedido inválida” tras cambiar `ORDER_TOKEN_SECRET` | La cookie se firmó con el secreto anterior | Es lo esperado por seguridad; inicia una compra nueva. |
 | Las fotos no aparecen | La ruta en `src/data/*.ts` no existe en `public/` | Verifica la ruta exacta (ej. `/images/hero.jpg`); si falla, se muestra el marcador de diseño. |
-| La música no suena al abrir la página | El navegador bloquea el autoplay de audio con sonido hasta que la persona interactúa | Pulsa el botón flotante **Activar música** (abajo a la izquierda). Si no aparece o hay error de carga, revisa `previewUrl` / `audioFile` en `entrySong`; la vista previa de Spotify puede caducar: copia una nueva URL `https://p.scdn.co/mp3-preview/...` desde `https://open.spotify.com/embed/track/3L8ofLk2k4gF5zl28UyuaE` o usa un MP3 propio en `public/audio/`. |
+| La música no suena al abrir el inicio | El navegador bloquea el autoplay de audio con sonido hasta que la persona interactúa | Pulsa el botón dorado **Activar música** arriba a la derecha del marco de la foto principal (o toca el vinilo). Si no aparece o hay error de carga, revisa `previewUrl` / `audioFile` en `entrySong`; la vista previa de Spotify puede caducar: copia una nueva URL `https://p.scdn.co/mp3-preview/...` desde `https://open.spotify.com/embed/track/3L8ofLk2k4gF5zl28UyuaE` o usa un MP3 propio en `public/audio/`. |
 
 ---
 
@@ -325,7 +326,7 @@ El proyecto **no usa base de datos**. Los pedidos se guardan en un almacén en m
 
 - [ ] Fotos oficiales del artista (hero, biografía, contacto y galería) en `public/images/` y referenciadas en `site.ts`, `gallery.ts` y, si aportan, portadas de lanzamientos y fotos de productos.
 - [ ] IDs de YouTube en `src/data/videos.ts`.
-- [ ] (Opcional) MP3 oficial completo de la canción de bienvenida en `public/audio/` y su ruta en `src/data/site.ts` → `entrySong.audioFile`; mientras tanto suena la vista previa de 30 s de Spotify en bucle.
+- [ ] (Opcional) MP3 oficial completo de la canción del vinilo del hero en `public/audio/` y su ruta en `src/data/site.ts` → `entrySong.audioFile`; mientras tanto suena la vista previa de 30 s de Spotify en bucle.
 - [x] Teléfono real (`+57 300 656 8780`) y número de WhatsApp (`573006568780`) en `src/data/site.ts`.
 - [x] Correo real (`diegomoranorquesta@gmail.com`) en `src/data/site.ts` y en la política de privacidad (`messages/es.json` y `messages/en.json`).
 - [ ] Catálogo real y precios definitivos de productos (o decisión de ocultar/retirar la tienda de demostración).
