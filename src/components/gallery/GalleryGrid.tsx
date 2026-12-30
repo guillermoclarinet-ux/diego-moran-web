@@ -34,8 +34,7 @@ export async function GalleryGrid({
 
   return (
     <div className={cn('columns-1 gap-5', columnsClassName, className)}>
-      {items.map((item, index) => {
-        const caption = pickLocalized(item.caption, locale);
+      {items.map((item) => {
         const alt = pickLocalized(item.alt, locale);
 
         return (
@@ -59,18 +58,6 @@ export async function GalleryGrid({
                 className="h-full w-full"
               />
             </OfficialPhoto>
-
-            <figcaption className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-3 bg-gradient-to-b from-black/60 to-transparent p-5">
-              <span className="text-sm font-bold text-cream drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
-                {caption}
-              </span>
-              <span
-                aria-hidden="true"
-                className="font-display text-xl leading-none text-gold/85"
-              >
-                {String(index + 1).padStart(2, '0')}
-              </span>
-            </figcaption>
           </figure>
         );
       })}

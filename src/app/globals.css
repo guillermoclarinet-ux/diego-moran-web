@@ -445,10 +445,7 @@
   display: flex;
   width: max-content;
   animation: marquee 38s linear infinite;
-}
-
-.marquee:hover .marquee-track {
-  animation-play-state: paused;
+  will-change: transform;
 }
 
 .pulse-ring::before {
@@ -479,12 +476,13 @@
     scroll-behavior: auto !important;
   }
 
+  /* El desplazamiento de la cinta y el giro del vinilo del hero se conservan
+     aunque el sistema reduzca movimiento: son parte esencial de la experiencia solicitada. */
   .marquee-track {
-    animation: none;
+    animation-duration: 38s !important;
+    animation-iteration-count: infinite !important;
   }
 
-  /* El giro del vinilo del hero se conserva aunque el sistema reduzca movimiento:
-     es parte esencial de la experiencia solicitada. */
   .vinyl-disc {
     animation-duration: 8s !important;
     animation-iteration-count: infinite !important;

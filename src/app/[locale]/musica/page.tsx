@@ -7,10 +7,15 @@ import { RepertoireList } from '@/components/music/RepertoireList';
 import { PageHero } from '@/components/ui/PageHero';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { SocialIcon } from '@/components/ui/SocialIcon';
+import { LazyYouTube } from '@/components/videos/LazyYouTube';
 import { repertoire, releases } from '@/data/artist';
 import { siteConfig, spotifyEmbedUrl } from '@/data/site';
+import { videos } from '@/data/videos';
+import { Link } from '@/i18n/navigation';
 import { resolveLocale } from '@/i18n/resolve-locale';
+import { cn } from '@/lib/cn';
 import { buildPageMetadata } from '@/lib/seo';
+import { pickLocalized } from '@/types/content';
 
 type MusicPageProps = {
   params: Promise<{ locale: string }>;
@@ -37,10 +42,15 @@ export default async function MusicPage({ params }: MusicPageProps) {
   const { locale: rawLocale } = await params;
   const locale = resolveLocale(rawLocale);
   const t = await getTranslations({ locale, namespace: 'music' });
+  const tVideos = await getTranslations({ locale, namespace: 'videos' });
   const tCommon = await getTranslations({ locale, namespace: 'common' });
 
   const platforms = siteConfig.socials.filter((social) =>
     ['spotify', 'apple', 'youtube'].includes(social.id),
+  );
+  // En la página de música solo se listan los videos que ya tienen enlace oficial.
+  const availableVideos = videos.filter((video) =>
+    /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId.trim()),
   );
 
   return (
@@ -183,6 +193,51 @@ export default async function MusicPage({ params }: MusicPageProps) {
           </ul>
         </div>
       </section>
+
+      {availableVideos.length > 0 && (
+        <section className="section border-t border-white/10">
+          <div className="container-site">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+              <SectionHeading
+                eyebrow={t('videos.eyebrow')}
+                title={t('videos.title')}
+                description={t('videos.description')}
+              />
+              <Link href="/videos" className="btn-outline shrink-0">
+                {t('videos.cta')}
+                <LuArrowRight aria-hidden="true" className="h-4 w-4" />
+              </Link>
+            </div>
+
+            <div
+              className={cn(
+                'mt-10 grid gap-6',
+                availableVideos.length > 1 ? 'md:grid-cols-2' : 'mx-auto max-w-3xl',
+              )}
+            >
+              {availableVideos.map((video) => {
+                const title = pickLocalized(video.title, locale);
+                const subtitle = pickLocalized(video.subtitle, locale);
+
+                return (
+                  <LazyYouTube
+                    key={video.id}
+                    youtubeId={video.youtubeId}
+                    thumbnailSrc={video.thumbnail}
+                    title={title}
+                    subtitle={subtitle}
+                    playLabel={tVideos('playNamed', { title })}
+                    iframeTitle={tVideos('iframeTitle', { title })}
+                    comingSoonLabel={tVideos('comingSoon')}
+                    comingSoonDescription={tVideos('comingSoonDescription')}
+                    privacyNote={tVideos('privacyNote')}
+                  />
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="section">
         <div className="container-site grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-14">

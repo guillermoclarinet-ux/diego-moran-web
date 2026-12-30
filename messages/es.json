@@ -137,12 +137,6 @@
       "sealTop": "Salsa",
       "sealBottom": "de raíz"
     },
-    "repertoire": {
-      "eyebrow": "En su voz",
-      "title": "Un repertorio que hace bailar",
-      "description": "Clásicos de la salsa que forman parte de su repertorio.",
-      "seeMusic": "Escuchar su música"
-    },
     "releases": {
       "eyebrow": "Discografía reciente",
       "title": "Nuevos capítulos de su salsa",
@@ -243,6 +237,12 @@
       "eyebrow": "Repertorio",
       "title": "Temas para bailar toda la noche",
       "description": "Una selección de canciones que hacen parte de su repertorio."
+    },
+    "videos": {
+      "eyebrow": "En video",
+      "title": "Salsa para ver y sentir",
+      "description": "Presentaciones en vivo de su repertorio, listas para reproducir cuando tú quieras.",
+      "cta": "Ver todos los videos"
     }
   },
   "videos": {
@@ -292,7 +292,18 @@
     "featured": "Selección de ejemplo",
     "catalogTitle": "Catálogo",
     "catalogDescription": "Seis artículos de demostración: camisetas, gorras y música.",
-    "categoryLabel": "Categoría"
+    "categoryLabel": "Categoría",
+    "construction": {
+      "eyebrow": "Muy pronto",
+      "title": "Tienda en construcción",
+      "lead": "Estamos preparando la tienda de Diego Morán. Próximamente estará disponible con productos y novedades.",
+      "badge": "En construcción",
+      "headline": "Estamos trabajando en la tienda",
+      "text": "Mientras terminamos los últimos detalles, puedes seguir descubriendo su música, videos y galería.",
+      "note": "Vuelve pronto para ver lo que estamos preparando.",
+      "homeCta": "Volver al inicio",
+      "musicCta": "Escuchar su música"
+    }
   },
   "product": {
     "back": "Volver a la tienda",
@@ -463,7 +474,7 @@
       "whatsapp": "WhatsApp",
       "whatsappCta": "Escribir por WhatsApp",
       "note": "También puedes comunicarte directamente por teléfono o correo.",
-      "photoAlt": "Diego Morán en escena"
+      "photoAlt": "Retrato de estudio de Diego Morán con chaleco gris y corbatín plateado"
     },
     "form": {
       "title": "Cuéntanos sobre tu evento",

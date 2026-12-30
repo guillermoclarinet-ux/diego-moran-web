@@ -36,63 +36,65 @@ export function ReleaseCover({
         className,
       )}
     >
-      <OfficialPhoto
-        src={release.coverImage}
-        alt={alt}
-        className="absolute inset-0"
-        sizes={sizes}
-        imageClassName="transition-transform duration-700 group-hover:scale-[1.04]"
-      >
-        <div
-          className={cn('art-base absolute inset-0', `art-${release.tone}`)}
-          role="img"
-          aria-label={`${alt}. ${pendingLabel}`}
+      <div className="absolute inset-0">
+        <OfficialPhoto
+          src={release.coverImage}
+          alt={alt}
+          className="h-full w-full"
+          sizes={sizes}
+          imageClassName="transition-transform duration-700 group-hover:scale-[1.04]"
         >
-          <div className="pattern-rays absolute inset-0 opacity-70" aria-hidden="true" />
-
           <div
-            aria-hidden="true"
-            className="absolute -right-14 -bottom-16 h-56 w-56 rounded-full border border-white/15 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.75)] opacity-90 transition-transform duration-700 group-hover:rotate-12"
-            style={vinylStyle}
+            className={cn('art-base absolute inset-0', `art-${release.tone}`)}
+            role="img"
+            aria-label={`${alt}. ${pendingLabel}`}
           >
-            <div className="absolute inset-[34%] rounded-full bg-gradient-to-br from-gold via-red to-red-dark" />
-            <div className="absolute inset-[46%] rounded-full bg-ink" />
-          </div>
+            <div className="pattern-rays absolute inset-0 opacity-70" aria-hidden="true" />
 
-          <div
-            aria-hidden="true"
-            className={cn(
-              'absolute top-5 left-5 text-[0.58rem] font-extrabold uppercase tracking-[0.22em]',
-              subtleColor,
-            )}
-          >
-            Diego Morán
-          </div>
+            <div
+              aria-hidden="true"
+              className="absolute -right-14 -bottom-16 h-56 w-56 rounded-full border border-white/15 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.75)] opacity-90 transition-transform duration-700 group-hover:rotate-12"
+              style={vinylStyle}
+            >
+              <div className="absolute inset-[34%] rounded-full bg-gradient-to-br from-gold via-red to-red-dark" />
+              <div className="absolute inset-[46%] rounded-full bg-ink" />
+            </div>
 
-          <div className="absolute inset-x-5 top-1/2 -translate-y-1/2">
-            <p
+            <div
+              aria-hidden="true"
               className={cn(
-                'font-display text-[clamp(2.2rem,5vw,3.4rem)] leading-[0.9] tracking-[0.02em]',
-                textColor,
+                'absolute top-5 left-5 text-[0.58rem] font-extrabold uppercase tracking-[0.22em]',
+                subtleColor,
               )}
             >
-              {release.title}
-            </p>
-          </div>
+              Diego Morán
+            </div>
 
-          <div
-            className={cn(
-              'absolute inset-x-5 bottom-5 flex items-end justify-between gap-3 text-[0.62rem] font-bold uppercase tracking-[0.16em]',
-              subtleColor,
-            )}
-          >
-            <span className="max-w-[70%] leading-snug">{pendingLabel}</span>
-            <span className={cn('font-display text-2xl leading-none tracking-[0.08em]', textColor)}>
-              {release.year}
-            </span>
+            <div className="absolute inset-x-5 top-1/2 -translate-y-1/2">
+              <p
+                className={cn(
+                  'font-display text-[clamp(2.2rem,5vw,3.4rem)] leading-[0.9] tracking-[0.02em]',
+                  textColor,
+                )}
+              >
+                {release.title}
+              </p>
+            </div>
+
+            <div
+              className={cn(
+                'absolute inset-x-5 bottom-5 flex items-end justify-between gap-3 text-[0.62rem] font-bold uppercase tracking-[0.16em]',
+                subtleColor,
+              )}
+            >
+              <span className="max-w-[70%] leading-snug">{pendingLabel}</span>
+              <span className={cn('font-display text-2xl leading-none tracking-[0.08em]', textColor)}>
+                {release.year}
+              </span>
+            </div>
           </div>
-        </div>
-      </OfficialPhoto>
+        </OfficialPhoto>
+      </div>
     </div>
   );
 }

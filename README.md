@@ -96,7 +96,7 @@ src/
       layout.tsx              Fuentes, providers, Header, Footer, botón WhatsApp
       page.tsx                Inicio: hero, biografía, repertorio, lanzamientos, videos, galería, CTA
       biografia/page.tsx      Biografía, línea de tiempo y repertorio
-      musica/page.tsx         Spotify embebido, plataformas, lanzamientos y repertorio
+      musica/page.tsx         Spotify embebido, plataformas, lanzamientos, videos disponibles y repertorio
       videos/page.tsx         Videos con carga diferida (fachada YouTube)
       galeria/page.tsx        Galería de fotos oficiales
       contacto/page.tsx       Datos de contacto y formulario de contrataciones
@@ -146,9 +146,10 @@ Todo el contenido vive en archivos de datos y en los JSON de mensajes:
 | --- | --- |
 | Teléfono, correo, número de WhatsApp, redes sociales | `src/data/site.ts` → `contact` y `socials`. Teléfono: `+57 300 656 8780`; WhatsApp (solo dígitos): `573006568780`; correo: `diegomoranorquesta@gmail.com`. |
 | Fotos oficiales (hero, biografía, contacto, banner) | Guarda las imágenes en `public/images/` y escribe la ruta en `src/data/site.ts` → `media` (ej. `/images/diego-moran-hero.jpg`). Si es `null` o la imagen falla, se muestra el marcador de diseño propio. |
-| Repertorio, línea de tiempo y lanzamientos | `src/data/artist.ts` |
+| Tienda en construcción | `src/data/site.ts` → `storeConfig.underConstruction`. Con `true`, todas las rutas de `/tienda` muestran el aviso “Tienda en construcción” sin borrar el catálogo, el carrito ni el pago. Cambia a `false` para publicarla. |
+| Repertorio, línea de tiempo y lanzamientos | `src/data/artist.ts` (las portadas se guardan en `public/images/releases/`). |
 | Canción del vinilo del hero (título, artista, audio y volumen) | `src/data/site.ts` → `entrySong`. Suena en el marco de la foto principal del inicio (`src/components/music/HeroVinylPlayer.tsx`): por defecto, la vista previa de 30 s de Spotify de «La Murga - Live» en bucle; para la canción completa, guarda el MP3 en `public/audio/` y escribe la ruta en `entrySong.audioFile` (ej. `/audio/la-murga-live.mp3`). |
-| Videos de YouTube | `src/data/videos.ts` → `youtubeId` (11 caracteres). Si está vacío se muestra la tarjeta “Muy pronto”. |
+| Videos de YouTube | `src/data/videos.ts` → `youtubeId` (11 caracteres). Los que tienen ID se muestran en **Música** (`/musica`), en **Videos** (`/videos`) y tienen prioridad en la sección “En video” del inicio; los que están vacíos se muestran como tarjeta “Muy pronto” en `/videos`. |
 | Galería | `src/data/gallery.ts` → `image` (ruta en `public/images/`). |
 | Productos, precios y descripciones | `src/data/products.ts` (precios en pesos colombianos, sin centavos). |
 | Textos de cualquier sección (ES/EN) | `messages/es.json` y `messages/en.json` (mismas claves en ambos). |
@@ -171,6 +172,12 @@ Todo el contenido vive en archivos de datos y en los JSON de mensajes:
 ### Videos de YouTube
 
 En `src/data/videos.ts`, escribe el ID del video (la parte que va después de `watch?v=` o `youtu.be/`). El reproductor usa el dominio `youtube-nocookie.com` y solo se carga cuando la persona hace clic en “Reproducir” (fachada con carga diferida).
+
+- Los videos con `youtubeId` válido se muestran en la sección **En video** de la página **Música** (`/musica`), en la página **Videos** (`/videos`) y tienen prioridad en la sección “En video” del inicio.
+- Los que aún no tienen ID se muestran como tarjeta **Muy pronto** en `/videos` y no aparecen en `/musica` hasta completarlos.
+- Actualmente están cargados **La Murga** (`lxdg55ja5Tg`) y **La Rebelión** (`UqXZbdu35Vw`). Faltan: Lloro, Bésame, Sobredosis y Pal' Bailador.
+- Las miniaturas de los videos se guardan en `public/images/videos/` y se enlazan en `src/data/videos.ts` → `thumbnail` (ej. `/images/videos/la-murga.jpg`).
+- Para agregar los demás, pega el ID en el campo `youtubeId` de cada video en `src/data/videos.ts`.
 
 ### Marca y diseño
 
@@ -325,7 +332,7 @@ El proyecto **no usa base de datos**. Los pedidos se guardan en un almacén en m
 ## 14. Checklist de lanzamiento (datos pendientes)
 
 - [ ] Fotos oficiales del artista (hero, biografía, contacto y galería) en `public/images/` y referenciadas en `site.ts`, `gallery.ts` y, si aportan, portadas de lanzamientos y fotos de productos.
-- [ ] IDs de YouTube en `src/data/videos.ts`.
+- [ ] IDs de YouTube en `src/data/videos.ts` (La Murga y La Rebelión ya tienen ID; faltan Lloro, Bésame, Sobredosis y Pal' Bailador).
 - [ ] (Opcional) MP3 oficial completo de la canción del vinilo del hero en `public/audio/` y su ruta en `src/data/site.ts` → `entrySong.audioFile`; mientras tanto suena la vista previa de 30 s de Spotify en bucle.
 - [x] Teléfono real (`+57 300 656 8780`) y número de WhatsApp (`573006568780`) en `src/data/site.ts`.
 - [x] Correo real (`diegomoranorquesta@gmail.com`) en `src/data/site.ts` y en la política de privacidad (`messages/es.json` y `messages/en.json`).

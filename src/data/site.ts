@@ -58,9 +58,9 @@ export const siteConfig = {
    * Mientras el valor sea null se muestra un marcador de diseño propio.
    */
   media: {
-    heroPhoto: null as string | null,
-    bioPhoto: null as string | null,
-    bookingPhoto: null as string | null,
+    heroPhoto: '/images/dsc09174-editar-1.jpg' as string | null,
+    bioPhoto: '/images/dsc08973-editar.jpg' as string | null,
+    bookingPhoto: '/images/dsc08993-editar.jpg' as string | null,
     storeBanner: null as string | null,
   },
   socials: [
@@ -97,6 +97,16 @@ export type SocialId = (typeof siteConfig.socials)[number]['id'];
 export const spotifyArtistId = '6nKy4vPEfFBmwtoGwISJXj';
 export const spotifyEmbedUrl = `https://open.spotify.com/embed/artist/${spotifyArtistId}?utm_source=generator&theme=0`;
 export const youtubeChannelUrl = 'https://www.youtube.com/@DiegoMoranOfficial';
+
+/**
+ * ESTADO DE LA TIENDA
+ * Cambia underConstruction a false cuando la tienda esté lista para publicarse.
+ * Mientras sea true, todas las rutas de /tienda muestran el aviso "Tienda en
+ * construcción" sin eliminar el catálogo, el carrito, el checkout ni los pagos.
+ */
+export const storeConfig: { underConstruction: boolean } = {
+  underConstruction: true,
+};
 
 export function getWhatsappUrl(locale: AppLocale): string {
   const message = encodeURIComponent(siteConfig.contact.whatsappMessage[locale]);

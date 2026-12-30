@@ -12,7 +12,9 @@ import {
   LuRotateCcw,
 } from 'react-icons/lu';
 import { ClearCartOnSuccess } from '@/components/store/ClearCartOnSuccess';
+import { StoreUnderConstruction } from '@/components/store/StoreUnderConstruction';
 import { getProductById } from '@/data/products';
+import { storeConfig } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 import { resolveLocale } from '@/i18n/resolve-locale';
 import { notifyOrderApproved } from '@/lib/order-notifications';
@@ -115,6 +117,11 @@ function StatusIcon({ tone }: { tone: StatusView['tone'] }) {
 export default async function ConfirmationPage({ params, searchParams }: ConfirmationPageProps) {
   const { locale: rawLocale, reference: rawReference } = await params;
   const locale: AppLocale = resolveLocale(rawLocale);
+
+  if (storeConfig.underConstruction) {
+    return <StoreUnderConstruction locale={locale} />;
+  }
+
   const reference = rawReference.trim().toUpperCase();
 
   if (!REFERENCE_PATTERN.test(reference)) notFound();

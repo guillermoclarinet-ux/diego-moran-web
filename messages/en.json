@@ -137,12 +137,6 @@
       "sealTop": "Salsa",
       "sealBottom": "with roots"
     },
-    "repertoire": {
-      "eyebrow": "In his voice",
-      "title": "A repertoire that gets everyone dancing",
-      "description": "Salsa classics that are part of his repertoire.",
-      "seeMusic": "Listen to his music"
-    },
     "releases": {
       "eyebrow": "Recent discography",
       "title": "New chapters of his salsa",
@@ -243,6 +237,12 @@
       "eyebrow": "Repertoire",
       "title": "Songs to dance all night long",
       "description": "A selection of songs that are part of his repertoire."
+    },
+    "videos": {
+      "eyebrow": "On video",
+      "title": "Salsa to watch and feel",
+      "description": "Live performances from his repertoire, ready to play whenever you want.",
+      "cta": "See all videos"
     }
   },
   "videos": {
@@ -292,7 +292,18 @@
     "featured": "Sample selection",
     "catalogTitle": "Catalog",
     "catalogDescription": "Six demo items: T-shirts, caps and music.",
-    "categoryLabel": "Category"
+    "categoryLabel": "Category",
+    "construction": {
+      "eyebrow": "Coming soon",
+      "title": "Store under construction",
+      "lead": "We are preparing Diego Morán’s store. It will be available soon with products and news.",
+      "badge": "Under construction",
+      "headline": "We are working on the store",
+      "text": "While we finish the final details, you can keep exploring his music, videos and gallery.",
+      "note": "Check back soon to see what we are preparing.",
+      "homeCta": "Back to home",
+      "musicCta": "Listen to his music"
+    }
   },
   "product": {
     "back": "Back to the store",
@@ -463,7 +474,7 @@
       "whatsapp": "WhatsApp",
       "whatsappCta": "Message on WhatsApp",
       "note": "You can also reach us directly by phone or email.",
-      "photoAlt": "Diego Morán on stage"
+      "photoAlt": "Studio portrait of Diego Morán wearing a grey vest and silver bow tie"
     },
     "form": {
       "title": "Tell us about your event",

@@ -1,18 +1,17 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { FaSpotify, FaWhatsapp } from 'react-icons/fa6';
-import { LuArrowRight, LuCalendarDays, LuHeadphones, LuPlay } from 'react-icons/lu';
+import { LuArrowRight, LuCalendarDays, LuPlay } from 'react-icons/lu';
 import { GalleryGrid } from '@/components/gallery/GalleryGrid';
 import { HeroVinylPlayer } from '@/components/music/HeroVinylPlayer';
 import { ReleaseCover } from '@/components/music/ReleaseCover';
-import { RepertoireList } from '@/components/music/RepertoireList';
 import { ArtistJsonLd } from '@/components/seo/ArtistJsonLd';
 import { OfficialPhoto } from '@/components/ui/OfficialPhoto';
 import { PhotoPlaceholder } from '@/components/ui/PhotoPlaceholder';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { SocialIcon } from '@/components/ui/SocialIcon';
 import { LazyYouTube } from '@/components/videos/LazyYouTube';
-import { repertoire, releases } from '@/data/artist';
+import { releases } from '@/data/artist';
 import { getWhatsappUrl, siteConfig } from '@/data/site';
 import { videos } from '@/data/videos';
 import { Link } from '@/i18n/navigation';
@@ -48,7 +47,10 @@ export default async function HomePage({ params }: HomePageProps) {
   const tCommon = await getTranslations({ locale, namespace: 'common' });
   const tVideos = await getTranslations({ locale, namespace: 'videos' });
   const tMusic = await getTranslations({ locale, namespace: 'music' });
-  const featuredVideos = videos.slice(0, 2);
+  // En el inicio se muestran primero los videos que ya tienen enlace oficial.
+  const featuredVideos = [...videos]
+    .sort((a, b) => Number(Boolean(b.youtubeId.trim())) - Number(Boolean(a.youtubeId.trim())))
+    .slice(0, 2);
 
   return (
     <>
@@ -240,26 +242,7 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      {/* 3. Repertorio */}
-      <section className="relative border-y border-white/10 bg-black/25 py-20 sm:py-24">
-        <div className="container-site">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <SectionHeading
-              eyebrow={t('repertoire.eyebrow')}
-              title={t('repertoire.title')}
-              description={t('repertoire.description')}
-            />
-            <Link href="/musica" className="btn-outline shrink-0">
-              <LuHeadphones aria-hidden="true" className="h-4 w-4" />
-              {t('repertoire.seeMusic')}
-            </Link>
-          </div>
-
-          <RepertoireList songs={repertoire} className="mt-10 lg:grid-cols-3" />
-        </div>
-      </section>
-
-      {/* 4. Discografía reciente */}
+      {/* 3. Discografía reciente */}
       <section className="warm-stage relative overflow-hidden py-20 sm:py-24 lg:py-28">
         <div aria-hidden="true" className="pattern-rays absolute inset-0 opacity-40" />
         <div className="container-site relative">
@@ -304,7 +287,7 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      {/* 5. Videos */}
+      {/* 4. Videos */}
       <section className="section">
         <div className="container-site">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -328,6 +311,7 @@ export default async function HomePage({ params }: HomePageProps) {
                 <LazyYouTube
                   key={video.id}
                   youtubeId={video.youtubeId}
+                  thumbnailSrc={video.thumbnail}
                   title={title}
                   subtitle={subtitle}
                   playLabel={tVideos('playNamed', { title })}
@@ -342,7 +326,7 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      {/* 6. Galería (avance) */}
+      {/* 5. Galería (avance) */}
       <section className="relative border-y border-white/10 bg-black/25 py-20 sm:py-24">
         <div className="container-site">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -361,7 +345,7 @@ export default async function HomePage({ params }: HomePageProps) {
         </div>
       </section>
 
-      {/* 7. Contrataciones */}
+      {/* 6. Contrataciones */}
       <section className="gold-stage relative overflow-hidden">
         <div aria-hidden="true" className="pattern-grid absolute inset-0 opacity-30" />
         <div

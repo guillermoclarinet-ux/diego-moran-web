@@ -47,6 +47,7 @@ export default async function VideosPage({ params }: VideosPageProps) {
                 <LazyYouTube
                   key={video.id}
                   youtubeId={video.youtubeId}
+                  thumbnailSrc={video.thumbnail}
                   title={title}
                   subtitle={subtitle}
                   playLabel={t('playNamed', { title })}

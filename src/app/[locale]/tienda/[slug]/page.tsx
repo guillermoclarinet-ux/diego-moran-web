@@ -6,9 +6,11 @@ import { LuArrowLeft, LuInfo, LuShieldCheck, LuTruck } from 'react-icons/lu';
 import { AddToCartPanel } from '@/components/store/AddToCartPanel';
 import { ProductArt } from '@/components/store/ProductArt';
 import { ProductCard } from '@/components/store/ProductCard';
+import { StoreUnderConstruction } from '@/components/store/StoreUnderConstruction';
 import { ProductJsonLd } from '@/components/seo/ProductJsonLd';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { getProductBySlug, products } from '@/data/products';
+import { storeConfig } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 import { resolveLocale } from '@/i18n/resolve-locale';
 import { formatCop } from '@/lib/pricing';
@@ -26,6 +28,16 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: ProductPageProps): Promise<Metadata> {
   const { locale: rawLocale, slug } = await params;
   const locale = resolveLocale(rawLocale);
+  if (storeConfig.underConstruction) {
+    const tMeta = await getTranslations({ locale, namespace: 'meta.store' });
+    return buildPageMetadata({
+      locale,
+      title: tMeta('title'),
+      description: tMeta('description'),
+      path: '/tienda',
+    });
+  }
+
   const product = getProductBySlug(slug);
 
   if (!product) {
@@ -52,6 +64,11 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
 export default async function ProductPage({ params }: ProductPageProps) {
   const { locale: rawLocale, slug } = await params;
   const locale = resolveLocale(rawLocale);
+
+  if (storeConfig.underConstruction) {
+    return <StoreUnderConstruction locale={locale} />;
+  }
+
   const product = getProductBySlug(slug);
 
   if (!product) notFound();

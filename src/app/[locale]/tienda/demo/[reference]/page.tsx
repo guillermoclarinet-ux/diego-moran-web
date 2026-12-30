@@ -3,8 +3,10 @@ import { notFound, redirect } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
 import { LuArrowLeft, LuInfo } from 'react-icons/lu';
 import { DemoPayment } from '@/components/store/DemoPayment';
+import { StoreUnderConstruction } from '@/components/store/StoreUnderConstruction';
 import { PageHero } from '@/components/ui/PageHero';
 import { getProductById } from '@/data/products';
+import { storeConfig } from '@/data/site';
 import { Link } from '@/i18n/navigation';
 import { resolveLocale } from '@/i18n/resolve-locale';
 import { getOrder } from '@/lib/orders';
@@ -37,6 +39,11 @@ export async function generateMetadata({ params }: DemoPageProps): Promise<Metad
 export default async function DemoPage({ params }: DemoPageProps) {
   const { locale: rawLocale, reference: rawReference } = await params;
   const locale = resolveLocale(rawLocale);
+
+  if (storeConfig.underConstruction) {
+    return <StoreUnderConstruction locale={locale} />;
+  }
+
   const reference = rawReference.trim().toUpperCase();
 
   if (!REFERENCE_PATTERN.test(reference)) notFound();

@@ -2,8 +2,10 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { LuInfo, LuShieldCheck, LuTruck } from 'react-icons/lu';
 import { ProductCatalog } from '@/components/store/ProductCatalog';
+import { StoreUnderConstruction } from '@/components/store/StoreUnderConstruction';
 import { PageHero } from '@/components/ui/PageHero';
 import { products } from '@/data/products';
+import { storeConfig } from '@/data/site';
 import { resolveLocale } from '@/i18n/resolve-locale';
 import { toStoreProduct } from '@/lib/product-view';
 import { buildPageMetadata } from '@/lib/seo';
@@ -28,6 +30,11 @@ export async function generateMetadata({ params }: StorePageProps): Promise<Meta
 export default async function StorePage({ params }: StorePageProps) {
   const { locale: rawLocale } = await params;
   const locale = resolveLocale(rawLocale);
+
+  if (storeConfig.underConstruction) {
+    return <StoreUnderConstruction locale={locale} />;
+  }
+
   const t = await getTranslations({ locale, namespace: 'store' });
   const catalog = products.map((product) => toStoreProduct(product, locale));
 

@@ -8,6 +8,11 @@ export type VideoItem = {
    * Déjalo vacío ('') para mostrar la tarjeta "próximamente" mientras llega el material oficial.
    */
   youtubeId: string;
+  /**
+   * Ruta a la miniatura oficial del video en /public/images/videos.
+   * Déjala en null para mostrar la tarjeta de diseño propio sin miniatura.
+   */
+  thumbnail: string | null;
   title: Localized;
   subtitle: Localized;
 };
@@ -19,39 +24,40 @@ export type VideoItem = {
  */
 export const videos: VideoItem[] = [
   {
-    id: 'lloro',
-    youtubeId: '',
-    title: { es: 'Lloro', en: 'Lloro' },
-    subtitle: { es: 'Video musical', en: 'Music video' },
+    id: 'la-murga',
+    // Diego Morán - La Murga (Live)
+    youtubeId: 'lxdg55ja5Tg',
+    thumbnail: '/images/videos/la-murga.jpg',
+    title: { es: 'La Murga', en: 'La Murga' },
+    subtitle: { es: 'Presentación en vivo', en: 'Live performance' },
   },
   {
     id: 'besame',
     youtubeId: '',
+    thumbnail: null,
     title: { es: 'Bésame', en: 'Bésame' },
     subtitle: { es: 'Video musical', en: 'Music video' },
   },
   {
     id: 'la-rebelion',
-    youtubeId: '',
+    // La Rebelión - Alberto Barros (Concierto en vivo)
+    youtubeId: 'UqXZbdu35Vw',
+    thumbnail: '/images/videos/la-rebelion.jpg',
     title: { es: 'La Rebelión', en: 'La Rebelión' },
     subtitle: { es: 'Presentación en vivo', en: 'Live performance' },
   },
   {
     id: 'sobredosis',
     youtubeId: '',
+    thumbnail: null,
     title: { es: 'Sobredosis', en: 'Sobredosis' },
     subtitle: { es: 'Presentación en vivo', en: 'Live performance' },
   },
   {
     id: 'pal-bailador',
     youtubeId: '',
+    thumbnail: null,
     title: { es: "Pal' Bailador", en: "Pal' Bailador" },
-    subtitle: { es: 'Presentación en vivo', en: 'Live performance' },
-  },
-  {
-    id: 'la-murga',
-    youtubeId: '',
-    title: { es: 'La Murga', en: 'La Murga' },
     subtitle: { es: 'Presentación en vivo', en: 'Live performance' },
   },
 ];
